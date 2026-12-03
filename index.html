@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>KAWAIIII</title>
+    <style>
+      body {
+          margin: 0;
+          padding: 20px;
+          font-family: ';
+          color:rgb(226, 102, 102);
+      }
+
+      #bg-video {
+          position: fixed;
+          top: 0;
+          left: 0;
+          width: 100vw;
+          height: 100vh;
+          object-fit: cover;
+          z-index: -1;
+      }
+
+      h1, h2 {
+          color: rgb(100, 15, 15);
+          text-align: center;
+          text-shadow: 2px 3px 7px rgb(216, 143, 143);
+      }
+
+      p {
+          color: #c56565;
+          text-align: left;
+          font-weight: bold;
+          margin-bottom: 5px;
+          text-shadow: 2px 2px 4px rgb(180, 113, 113);
+      }
+
+      input {
+          padding: 8px;
+          border-radius: 5px;
+          border: 1px solid #c56565;
+          margin-bottom: 15px;
+          width: 220px;
+      }
+    </style>
+  </head>
+  <body>
+    <!-- LIVE WALLPAPER VIDEO (Inayos na ang type="video/mp4") -->
+    <video autoplay muted loop id="bg-video">
+      <source src="asta.mp4" type="video/mp4" />
+    </video>
+
+    <h1>BLACK CLOVER</h1>
+
+    <div style="display: flex">
+      <div>
+        <p>NAME:</p>
+        <input type="text" />
+
+        <p>AGE:</p>
+        <input type="text" />
+
+        <p>BIRTHDAY:</p>
+        <input type="date" />
+
+        <p>EMAIL ADDRESS:</p>
+        <input type="email" />
+      </div>
+
+      <div style="margin-left: 320px">
+        <p>ADDRESS:</p>
+        <input type="text" />
+
+        <p>SEX:</p>
+        <input type="text" />
+
+        <p>LRN:</p>
+        <input type="text" />
+
+        <p>NUMBER:</p>
+        <input type="text" />
+      </div>
+    </div>
+  </body>
+</html>
